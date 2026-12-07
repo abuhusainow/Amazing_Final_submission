@@ -21,3 +21,11 @@ SEED = os.getenv("SEED", "None")
 ALGORITHM = os.getenv("ALGORITHM", "simple")
 DISPLAY_MODE = os.getenv("DISPLAY_MODE", "standard")
 
+class egal(enum):
+    WIDTH=1
+    
+class Cell
+
+class MazeGenerator():
+    def __init__(self)
+        self.width = WIDTH
