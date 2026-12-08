@@ -9,7 +9,7 @@ except ImportError:
         "\tpip install python-dotenv")
     sys.exit(1)
 
-load_dotenv("config.txt")
+load_dotenv(sys.argv[1])
 
 WIDTH = os.getenv("WIDTH", )
 HEIGHT = os.getenv("HEIGHT", )
@@ -21,11 +21,21 @@ SEED = os.getenv("SEED", "None")
 ALGORITHM = os.getenv("ALGORITHM", "simple")
 DISPLAY_MODE = os.getenv("DISPLAY_MODE", "standard")
 
-class egal(enum):
-    WIDTH=1
-    
-class Cell
+print(type(WIDTH))
+print(type(HEIGHT))
+print(type(ENTRY))
+print(type(EXIT))
+print(type(OUTPUT_FILE))
+print(type(PERFECT))
+print(type(SEED))
+print(type(ALGORITHM))
+print(type(DISPLAY_MODE))
 
-class MazeGenerator():
-    def __init__(self)
-        self.width = WIDTH
+# class egal(enum):
+#     WIDTH=1
+    
+# class Cell
+
+# class MazeGenerator():
+#     def __init__(self)
+#         self.width = WIDTH
