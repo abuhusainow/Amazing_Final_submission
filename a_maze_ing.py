@@ -20,22 +20,3 @@ PERFECT = os.getenv("PERFECT", )
 SEED = os.getenv("SEED", "None")
 ALGORITHM = os.getenv("ALGORITHM", "simple")
 DISPLAY_MODE = os.getenv("DISPLAY_MODE", "standard")
-
-print(type(WIDTH))
-print(type(HEIGHT))
-print(type(ENTRY))
-print(type(EXIT))
-print(type(OUTPUT_FILE))
-print(type(PERFECT))
-print(type(SEED))
-print(type(ALGORITHM))
-print(type(DISPLAY_MODE))
-
-# class egal(enum):
-#     WIDTH=1
-    
-# class Cell
-
-# class MazeGenerator():
-#     def __init__(self)
-#         self.width = WIDTH
