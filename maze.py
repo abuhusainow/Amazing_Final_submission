@@ -1,1 +1,4 @@
-maze: list[list[list[int]]] =[]
+
+
+class Mazegenerator:
+    pass
