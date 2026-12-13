@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mazegen"
+version = "1.0.0"
+description = "Reusable maze generator (perfect and non-perfect mazes with a 42 pattern)"
+readme = "README.md"
+license = { file = "LICENSE.md" }
+authors = [
+    { name = "booz" },
+    { name = "ahusainow" },
+]
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "flake8",
+    "mypy",
+    "build",
+]
+
+[tool.setuptools]
+packages = ["mazegen"]

@@ -1,7 +1,9 @@
+# Default configuration for A-Maze-ing
+# Coordinates are x,y (x = column, y = row), starting at 0
 WIDTH=20
 HEIGHT=15
 ENTRY=0,0
 EXIT=19,14
 OUTPUT_FILE=maze.txt
 PERFECT=True
-SEED=0
+SEED=42
