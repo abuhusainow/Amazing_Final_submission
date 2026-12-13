@@ -47,7 +47,7 @@ class Path:
     """
     def __init__(
             self,
-            entry: tuple[int, int], 
+            entry: tuple[int, int],
             path_walked_coord: list[tuple[int, int]] = []) -> None:
         self._pos = entry
         self.path_walked: str = ""
@@ -80,6 +80,7 @@ class Path:
             self._check_neighbor()
 
 
+path_lst: list[Path] = []
 
 
 test = Path()
