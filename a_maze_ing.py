@@ -54,6 +54,7 @@ def main() -> None:
         sys.exit(1)
 
     def save() -> None:
+        """Write the current maze to the configured output file."""
         try:
             write_output(maze, config.OUTPUT_FILE)
         except OSError as err:
