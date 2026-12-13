@@ -12,7 +12,7 @@ debug:
 clean:
 	rm -rf __pycache__ mazegen/__pycache__ .mypy_cache build dist *.egg-info
 
-SRC = a_maze_ing.py parsing.py display.py maze_analyzer.py mazegen
+SRC = a_maze_ing.py parsing.py display.py mazegen
 
 lint:
 	flake8 $(SRC)
